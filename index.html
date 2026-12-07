@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="sv">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Startsida | Digital bildbehandling</title>
+  <link rel="icon" href="bilder/favicon.ico" sizes="16x16">
+  <link rel="icon" href="bilder/favicon.png" type="image/png" sizes="32x32">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html"><img src="bilder/logo.svg" width="42" height="42" alt=""> Bildlaborationen</a>
+      <nav aria-label="Huvudmeny"><a href="index.html" aria-current="page">Startsida</a>
+        <a href="bildredigering.html">Bildredigering</a>
+        <a href="om-mig.html">Om mig</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="content">
+        <h1>Vid vattnet</h1>
+        <p>En bildserie om ljus och färg</p>
+      </div>
+    </section>
+    <section class="content section">
+      <h2>Min bildserie</h2>
+      <p>Jag valde tre bilder med byggnader vid vatten. Med Python och bildbiblioteket Pillow justerade jag ljus,
+        kontrast och färger för att ge serien en mjuk, naturlig stil. Jag använde också en färgmask med NumPy. De
+        dämpade blå och gröna tonerna i bilderna återkommer i webbplatsens färger.</p>
+      <div class="gallery">
+        <figure><a href="bildredigering.html#bild-1" aria-label="Se redigeringen av kanalen"><img
+              src="bilder/bildserie001.jpeg" alt="Hus i pastellfärger och små båtar i en kanal" width="2000"
+              height="1853" loading="lazy"></a>
+          <figcaption>Kanalen</figcaption>
+        </figure>
+        <figure><a href="bildredigering.html#bild-2" aria-label="Se redigeringen av byggnaden vid bron"><img
+              src="bilder/bildserie002.jpeg" alt="Tegelbyggnad och grönska bakom ett broräcke" width="2000"
+              height="2667" loading="lazy"></a>
+          <figcaption>Byggnaden vid bron</figcaption>
+        </figure>
+        <figure><a href="bildredigering.html#bild-3" aria-label="Se redigeringen av sjöbodarna"><img
+              src="bilder/bildserie003.jpeg" alt="Sjöbodar och båtar framför en bergvägg" width="1668" height="784"
+              loading="lazy"></a>
+          <figcaption>Sjöbodarna</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>
